@@ -1,8 +1,7 @@
-ATUALIZAÇÃO 6 + 4 — baseada nos dois arquivos enviados em 30/11.
-1. Guarde cópia do app.js e das regras atuais.
-2. No Firebase, publique firestore.rules (somente novos caminhos de notas; regras anteriores preservadas).
-3. No GitHub substitua somente app.js. Não importe casos nem altere firebase-config.js.
-4. Teste com professor e conta de teste: critérios, rascunho privado, ausência de nota publicada. Teste publicação em ambiente separado antes de usar notas reais; não publique notas fictícias em grupos ativos.
-5. Notas preliminares podem ser incompletas; publicação exige todos os critérios das cinco equipes e grupo. Notas publicadas permanecem até nova publicação. Vínculo atual da equipe determina acesso.
-6. Reversão: restaure app.js e regras originais; não exclua documentos.
-Validação local: sintaxe JS e integridade ZIP. Regras não compiladas em emulador, sem teste no Firebase real.
+1. Faça backup do app.js e das regras atuais.
+2. Publique firestore.rules no Firebase.
+3. Substitua apenas app.js no GitHub. Mantenha index.html e firebase-config.js.
+4. Entre como professor e localize Avaliação das sínteses. Importe os dois JSON separadamente pelos botões correspondentes. NÃO envie os JSON ao GitHub.
+5. Consulte cada caso. Teste Dupla 4 e outra dupla antes de liberar o uso.
+Sem publicação automática de notas. Importação preserva registros existentes.
+Versão inicial: WASI-II, RAVLT, FDT, D2-R; Katz/Lawton pendentes. Sem conferência de manuais oficiais.
