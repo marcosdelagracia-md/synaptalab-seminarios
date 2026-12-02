@@ -1,7 +1,1 @@
-SYNAPTALAB — MENU DOCENTE
-Base: SynaptaLab_Desempenho_Duplas.zip.
-Faça backup do app.js publicado e substitua apenas app.js. Aguarde o GitHub Pages e pressione Ctrl+F5.
-Não altere regras, index.html ou firebase-config.js. Não reimporte dados.
-Teste os oito módulos, retorno ao menu, notas, consultas e acesso discente.
-Monitoramento e laudos compartilham o módulo original para preservar seus controles. Cada seletor mantém sua seleção na sessão. Salve antes de trocar de caso ou atualizar.
-Validação sintática local; não testado no Firebase real.
+Faça backup do app.js atual. Substitua apenas app.js no GitHub. Ctrl+F5. No painel docente, clique Complementar avaliações privadas e importe o JSON separado. Não envie o JSON ao GitHub. Divergências são preservadas e informadas. Nenhuma publicação automática. Não altere regras. Teste no Firebase pendente.
