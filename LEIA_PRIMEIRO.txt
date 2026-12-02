@@ -1,9 +1,7 @@
-Base: SynaptaLab_Consultas_V2.zip e regras do pacote Atualizacao_Docente_Neuro.
-1. Confirme que estas são as versões em uso. Faça backup do app.js e das regras publicadas. Se houver mudanças posteriores, não substitua antes de reconciliar.
-2. Publique firestore.rules no Firebase (sem ativar faturamento).
-3. Substitua app.js no GitHub. Ctrl+F5.
-4. Professor: Avaliação das sínteses > escolha caso > Consultar avaliações. Preencha seis critérios, salve privado ou disponibilize avaliação preliminar. Retirar avaliação liberada oculta o gráfico em nova consulta.
-5. Aluno: Minha etapa > Acompanhamento do desempenho > Consultar avaliação preliminar. Teste com a dupla autorizada e outra dupla. Não há atualização automática por polling.
-6. JSON privado opcional: Importar registros privados só inclui duplas sem registro. Para registros existentes, use os valores do JSON como referência e preencha manualmente os critérios. Não publique o JSON no GitHub.
-Notas antigas sem critérios não são distribuídas automaticamente. A publicação é uma cópia separada; salvar privado não modifica a versão liberada. Nenhuma nota definitiva é publicada por este módulo.
-Teste local de sintaxe JS; regras e operação real não testadas no Firebase.
+SYNAPTALAB — MENU DOCENTE
+Base: SynaptaLab_Desempenho_Duplas.zip.
+Faça backup do app.js publicado e substitua apenas app.js. Aguarde o GitHub Pages e pressione Ctrl+F5.
+Não altere regras, index.html ou firebase-config.js. Não reimporte dados.
+Teste os oito módulos, retorno ao menu, notas, consultas e acesso discente.
+Monitoramento e laudos compartilham o módulo original para preservar seus controles. Cada seletor mantém sua seleção na sessão. Salve antes de trocar de caso ou atualizar.
+Validação sintática local; não testado no Firebase real.
