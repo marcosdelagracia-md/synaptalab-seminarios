@@ -1,9 +1,6 @@
-SYNAPTALAB — atualização do painel e laudo coletivo
-1. Guarde cópia do app.js e das regras atualmente publicados.
-2. Publique firestore.rules integralmente no Firebase Console (confira o editor antes de publicar).
-3. Substitua app.js no GitHub. Não altere index.html nem firebase-config.js.
-4. Recarregue com Ctrl+F5. Teste primeiro com professor e Kater.
-5. Confira painel, nota própria, nota coletiva, sigilo, publicação de síntese e liberação de laudo com etapas pendentes.
-6. Não importe casos, estudantes ou avaliações. Não habilite faturamento.
-Publicações antigas continuam visíveis pelo texto salvo; a próxima publicação cria uma cópia estável. Não é possível recuperar automaticamente o texto histórico anterior. A liberação docente não impede novas edições das duplas. Aceites e pareceres individuais continuam exigidos para a conclusão da discussão coletiva; a integração exige 100 caracteres. O dashboard mostra dados consultados, não monitoramento contínuo. Atualize manualmente.
-Validação: node --check aprovado; regras e interface ainda não testadas em emulador ou produção. As permissões legadas de leitura dos rascunhos das duplas dentro do próprio grupo foram mantidas por compatibilidade; notas privadas permanecem separadas. Não há migração automática.
+Correção de limites e retorno das avaliações docentes.
+Antes de atualizar, copie os textos não salvos e guarde os arquivos atuais.
+1. Firebase: substitua as regras completas por firestore.rules, confira e publique.
+2. GitHub: substitua app.js; aguarde a implantação e recarregue com Ctrl+F5.
+3. Grupo I, dupla II: consulte avaliações, preencha os seis critérios, salve e publique. O retorno aparece junto aos botões.
+Sem migração ou alteração de dados existentes. Limite nativo do Firestore de 1 MiB por documento permanece, assim como limites de imagens, cadastro e composição de equipes. Teste de sintaxe JS realizado; regras e gravação real não homologadas.
