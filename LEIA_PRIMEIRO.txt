@@ -1,7 +1,9 @@
-SynaptaLab — análise preliminar do laudo coletivo
-Base: pacote Complemento_Avaliacoes e regras do pacote Desempenho_Duplas.
-Faça backup do app.js e das regras atualmente publicadas. Compare as regras atuais com as deste pacote antes de publicar; se houver diferenças adicionais, preserve-as e remova apenas as cinco condições exists(publications/1 a 5) no bloco workflow/final_report.
-1. Publique a alteração das regras no Firebase Console > Firestore > Rules.
-2. Substitua app.js no GitHub e atualize com Ctrl+F5.
-3. Em um grupo com etapas pendentes, salve uma integração de pelo menos 100 caracteres. No painel docente, consulte Monitoramento e laudos coletivos e confira a conclusão.
-A liberação definitiva para aceites continua exigindo cinco pareceres e autorização docente. Não reimporte dados. Não há alteração de cobrança. Sintaxe JS verificada; regras e funcionamento real ainda não testados no Firebase.
+SYNAPTALAB — atualização do painel e laudo coletivo
+1. Guarde cópia do app.js e das regras atualmente publicados.
+2. Publique firestore.rules integralmente no Firebase Console (confira o editor antes de publicar).
+3. Substitua app.js no GitHub. Não altere index.html nem firebase-config.js.
+4. Recarregue com Ctrl+F5. Teste primeiro com professor e Kater.
+5. Confira painel, nota própria, nota coletiva, sigilo, publicação de síntese e liberação de laudo com etapas pendentes.
+6. Não importe casos, estudantes ou avaliações. Não habilite faturamento.
+Publicações antigas continuam visíveis pelo texto salvo; a próxima publicação cria uma cópia estável. Não é possível recuperar automaticamente o texto histórico anterior. A liberação docente não impede novas edições das duplas. Aceites e pareceres individuais continuam exigidos para a conclusão da discussão coletiva; a integração exige 100 caracteres. O dashboard mostra dados consultados, não monitoramento contínuo. Atualize manualmente.
+Validação: node --check aprovado; regras e interface ainda não testadas em emulador ou produção. As permissões legadas de leitura dos rascunhos das duplas dentro do próprio grupo foram mantidas por compatibilidade; notas privadas permanecem separadas. Não há migração automática.
